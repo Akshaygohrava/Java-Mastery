@@ -38,7 +38,7 @@ public class Memory {
 
 //            Stack Memory                                   Heap Memory 
 
-//        Each Thread has its own                    shared across all threads 
+//        Each Thread has its own Stack                   shared across all threads 
 //      Stores local variables, methods frames       Objects , Arrays , String pool , class metadata
 //         Small in Size 512kb - 1MB                          Large
 //           Very Fast In Speed                               Slower

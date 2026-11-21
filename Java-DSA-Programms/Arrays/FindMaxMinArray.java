@@ -47,8 +47,24 @@ public class FindMaxMinArray {
 
         int[] age = {45, 76, 89, 21, 22, 98, 11};
 
-        //
+        // find max age - Highest Age  
 
+        int max = age[0];
+        int min = age[0];
+
+        for(int i = 0; i <= age.length - 1;i++) {
+            if (max < age[i]) {
+                max = age[i];
+            }
+        }
+        for(int i = 0; i <= age.length - 1;i++) {
+            if (min > age[i]) {
+                min = age[i];
+            }
+        }
+
+        System.out.println("The Highest Age : " + max);
+        System.out.println("The Smallest Age : " + min);
 
 
         
