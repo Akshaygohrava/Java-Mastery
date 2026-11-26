@@ -65,6 +65,8 @@ public class CoreJava2 {
         obj.nonstaticmethod();  // non-static method
 
         System.out.println(obj.a + obj.b + obj.c + obj.d);
+
+        // Only non-static, non-private, non-final methods can be truly overridden.
         
     }
 }
