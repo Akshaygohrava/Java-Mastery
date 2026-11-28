@@ -10,10 +10,14 @@ public class StudentReport {
         this.age = age;
     }
 
-    
+    // Find Average Marks Among All Students
 
-    
 
+    // Find Best Student with Highest Marks 
+
+
+    // Find Failed Students , Who Less than 40 Marks 
+    
 
     public static void main(String[] args) {
 
@@ -28,6 +32,7 @@ public class StudentReport {
         students.put("Nishant", 54);
         students.put("Mandar", 71);
         students.put("Shubham", 39);
+        students.put("Arib", 38);
 
         System.out.println(students.get("Rahul"));
         
