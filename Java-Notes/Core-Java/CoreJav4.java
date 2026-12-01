@@ -6,6 +6,7 @@ public class CoreJav4 {
         // BufferReader - BufferWritter 
 
 
+        // this and Super()
         
 
 

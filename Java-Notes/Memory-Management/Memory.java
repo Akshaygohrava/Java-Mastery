@@ -16,7 +16,8 @@ public class Memory {
 // Garbage Collection (GC) is Java's automatic memory management mechanism that reclaims memory occupied by objects, 
 // that are no longer in use by the program. It frees developers from manually allocating and deallocating memory (unlike C/C++).
 
-// Stack is a region of memory that stores methods execution states , local primitives , reference And 
+// Stack is a small region of memory that stores methods execution states , local primitives , reference And 
+// Each Thread has its own Stack   
 // The stack cleans itself up automatically. No garbage collector needed for stack memory. 
 // (Uses JVM to Clean automatically ...)
 

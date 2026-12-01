@@ -12,6 +12,7 @@ public class Exceptions {
         // Run-time Exception occurs at executing the program , it compiles , but throw errors 
 
 
+        // Run-Time Exceptions 
         int result = 10 / 0;  // ArithmeticException , cannot devide by zero
         System.out.println(result);   // never reached 
 

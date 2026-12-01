@@ -15,6 +15,35 @@ public class MyRunnable {
         t.start();
 
 
+
+
+        // Simplest Runnable Example Called via Thread
+
+        // Create a Runnable using a lambda
+        Runnable task1 = () -> System.out.println("Running in: Task 1 " + Thread.currentThread().getName());
+
+        // Wrap it in a Thread and start it
+        Thread thread = new Thread(task1);
+        thread.start();
+
+
+
+        // Classic (pre-lambda) version
+
+        Runnable task2 = new Runnable() {
+            @Override 
+            public void run() {
+                System.out.println("Hello, I M Task2 !");
+            }
+        };
+
+        new Thread(task2).start();
+
+
+        // Even shorter
+        new Thread(() -> System.out.println("Hi from thread")).start();
+
+        
     }
 }
 

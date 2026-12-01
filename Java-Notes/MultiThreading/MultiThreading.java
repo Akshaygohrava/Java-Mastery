@@ -13,7 +13,7 @@ public class MultiThreading extends Thread {
 
         System.out.println("MultiThreading In Java !");
 
-        // Multithreading = running multiple tasks concurrently inside one program. Each task runs in its own 
+        // Multithreading = running multiple tasks concurrently inside one program. Each task runs in its own Thread or Memory ?
         // Thread — a lightweight unit of execution sharing the same memory.
         //  What Is a Thread?
         // A thread is the smallest unit of execution. A Java program starts with one thread (main). You can create more.

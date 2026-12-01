@@ -67,6 +67,8 @@ public class StreamAPIs {
         System.out.println("Collection Sorted Marks : " + sortedMarks);
         System.out.println("Collection ReverseSorted Marks : " + reverseSorted);
 
+        // Reduce - 
+
 
         // Limit and Skip 
 

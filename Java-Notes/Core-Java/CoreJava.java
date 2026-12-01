@@ -25,6 +25,8 @@ public class CoreJava {
 
         CoreJava obj = new CoreJava();    // Creating Object of Class CoreJava !
 
+        CoreJava obj2 = new CoreJava("Akshay", 77);   // Calling Parameterized Constructor
+
         System.out.println("My Name is " + obj.name);   // calling non-static variable through class pbject
 
         System.out.println("I M " + age + " Year Old !");

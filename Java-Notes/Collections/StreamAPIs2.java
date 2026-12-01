@@ -67,6 +67,7 @@ public class StreamAPIs2 {
 
         // 4. forEach with lambda
         names.forEach(s -> System.out.println("Hello " + s));
+        names.forEach(System.out::println);
 
         // 5. Thread with lambda
         new Thread(() -> System.out.println("Thread running")).start();
